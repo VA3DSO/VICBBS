@@ -17,7 +17,7 @@ RSA     = rsa.prg
 RSAB    = rsab.prg
 
 # Default target
-all: $(BBS) $(GAMES) $(EDITOR) $(FILES) $(SYSOP) $(RSA) $(RSAB)
+all: $(BBS) $(GAMES) $(EDITOR) $(FILES) $(SYSOP) #$(RSA) $(RSAB)
 	@echo "All BBS programs built."
 	c1541 bbsdev.dhd < inst.txt
 
