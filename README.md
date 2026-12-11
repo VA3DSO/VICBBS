@@ -1,4 +1,4 @@
-# VIC-BBS
+# VICBBS
 VIC-20 Bulletin Board System
 
 ![ds-bbs](https://repository-images.githubusercontent.com/888754159/6d61e2cc-c19a-4885-9846-0ec71defc770)
